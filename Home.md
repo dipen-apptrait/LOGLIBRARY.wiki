@@ -18,9 +18,10 @@ You need to add following gradle dependencies in yours "project/build.gradle"(Ro
 
 And add following gradle dependencies in yours "app/build.gradle"(Root gradle file).
 
-> dependencies {
->           compile 'com.github.dipen-apptrait:LOGLIBRARY:0.1.0'
->     }
+
+>      dependencies {
+>            compile 'com.github.dipen-apptrait:LOGLIBRARY:0.1.0'
+>      }
 
 
 **2. Start logging**
