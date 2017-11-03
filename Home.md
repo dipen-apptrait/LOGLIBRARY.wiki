@@ -37,10 +37,8 @@ Now open your activity
  - To log a debug message  
  ```LogLib.logDebug("This is a Debug Message");```
 
- 
+**3. Build and Run application**
 
+**4. Open Logcat window and you can see a log messages as attached.** 
 
-
-
-
-***
+![logcat-image](http://apptraitsolutions.com/images/logcat.png)
