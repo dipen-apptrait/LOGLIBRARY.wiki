@@ -8,15 +8,12 @@ Right now this library only supports gradle. So you can only add this library by
 
 If you are using android studio below 2.3.3 then you need to add following gradle dependencies in yours "project.gradle"(Root gradle file).
 
- allprojects {
+>    allprojects {
         repositories {
             jcenter()
             maven { url "https://jitpack.io" }
         }
    }
-***
-
-
 
 > compile 'com.github.dipen-apptrait:LOGLIBRARY:0.1.0'
 
