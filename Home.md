@@ -14,6 +14,7 @@ You need to add following gradle dependencies in yours "project.gradle"(Root gra
 >             maven { url "https://jitpack.io" }
 >         }
 >    }
+>
 
 And add following gradle dependencies in yours "app.gradle"(Root gradle file).
 
@@ -23,6 +24,7 @@ And add following gradle dependencies in yours "app.gradle"(Root gradle file).
 **2. Initialisation**
 
 **3. Start logging**
+
 Add following code in your activity,
 
  
