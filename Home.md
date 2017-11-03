@@ -25,7 +25,16 @@ And add following gradle dependencies in yours "app.gradle"(Root gradle file).
 
 **3. Start logging**
 
-Add following code in your activity,
+Now open your activity
+ 
+ - To log an error write 
+ ```logError("This is an Error");```
+
+ - To log an info message 
+ ```logInfo("This is an Info Message");```
+
+ - To log a debug message  
+ ```logDebug("This is a Debug Message");```
 
  
 
