@@ -6,7 +6,7 @@
 
 Right now this library only supports gradle. So you can only add this library by adding gradle dependencies. 
 
-You need to add following gradle dependencies in yours "project.gradle"(Root gradle file).
+You need to add following gradle dependencies in yours "project/build.gradle"(Root gradle file).
 
 >     allprojects {
 >         repositories {
@@ -16,9 +16,11 @@ You need to add following gradle dependencies in yours "project.gradle"(Root gra
 >    }
 >
 
-And add following gradle dependencies in yours "app.gradle"(Root gradle file).
+And add following gradle dependencies in yours "app/build.gradle"(Root gradle file).
 
-> compile 'com.github.dipen-apptrait:LOGLIBRARY:0.1.0'
+> dependencies {
+>           compile 'com.github.dipen-apptrait:LOGLIBRARY:0.1.0'
+>     }
 
 
 **2. Start logging**
