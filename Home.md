@@ -8,21 +8,21 @@ Right now this library only supports gradle. So you can only add this library by
 
 You need to add following gradle dependencies in yours ```project/build.gradle```(Root gradle file):
 ```
->     allprojects {
->         repositories {
->             jcenter()
->             maven { url "https://jitpack.io" }
->         }
->    }
->
+     allprojects {
+         repositories {
+             jcenter()
+             maven { url "https://jitpack.io" }
+         }
+    }
+
 ```
 And add following gradle dependencies in your ```app/build.gradle```:
 
-
->      dependencies {
->            compile 'com.github.dipen-apptrait:LOGLIBRARY:0.1.0'
->      }
-
+```
+      dependencies {
+            compile 'com.github.dipen-apptrait:LOGLIBRARY:0.1.0'
+      }
+```
 
 **2. Start logging**
 
