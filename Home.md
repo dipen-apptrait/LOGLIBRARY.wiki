@@ -21,20 +21,18 @@ And add following gradle dependencies in yours "app.gradle"(Root gradle file).
 > compile 'com.github.dipen-apptrait:LOGLIBRARY:0.1.0'
 
 
-**2. Initialisation**
-
-**3. Start logging**
+**2. Start logging**
 
 Now open your activity
  
  - To log an error write 
- ```logError("This is an Error");```
+ ```LogLib.logError("This is an Error");```
 
  - To log an info message 
- ```logInfo("This is an Info Message");```
+ ```LogLib.logInfo("This is an Info Message");```
 
  - To log a debug message  
- ```logDebug("This is a Debug Message");```
+ ```LogLib.logDebug("This is a Debug Message");```
 
  
 
